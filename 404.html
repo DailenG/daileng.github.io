@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Moved: Loadout is now Surjection</title>
+<script>
+  (function () {
+    var prefix = "/agent-loadout";
+    var p = location.pathname;
+    if (p === prefix || p.indexOf(prefix + "/") === 0) {
+      var rest = p.slice(prefix.length) || "/";
+      location.replace("https://surject.dev" + rest + location.search + location.hash);
+    }
+  })();
+</script>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem}</style>
+</head>
+<body>
+<h1>Not found</h1>
+<p>Looking for Loadout? It is now <a href="https://surject.dev/">Surjection</a>.</p>
+</body>
+</html>
